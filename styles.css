@@ -378,3 +378,72 @@ a { color: var(--neon); }
   html { scroll-behavior: auto; }
   .btn, .card { transition: none; }
 }
+
+/* ---------- Tagline-dominant hero (Dec 11, 2026) ---------- */
+.hero h1.tagline {
+  font-size: clamp(2.9rem, 8.5vw, 5.6rem);
+  line-height: 0.98;
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.35em;
+}
+.hero h1.tagline span { display: block; }
+.tagline-accent {
+  color: var(--neon);
+  text-shadow: 0 0 34px rgba(25, 181, 255, 0.45);
+}
+.hero-companion {
+  font-size: clamp(1.25rem, 3vw, 1.7rem);
+  font-weight: 800;
+  margin-bottom: 0.7em;
+}
+.hero-sell-line {
+  color: var(--muted);
+  font-size: 0.98rem;
+  border-left: 3px solid var(--neon);
+  padding-left: 14px;
+  max-width: 520px;
+  margin-top: 22px;
+}
+.hero-caption {
+  position: absolute; left: 16px; right: 16px; bottom: 16px;
+  background: rgba(3, 10, 20, 0.82);
+  border: 1px solid rgba(25, 181, 255, 0.55);
+  border-radius: 14px;
+  padding: 14px 18px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+.hero-caption strong { display: block; font-size: 1.08rem; }
+.hero-caption span { color: var(--muted); font-size: 0.94rem; }
+
+/* ---------- Business in a Box ---------- */
+.section-box {
+  background:
+    radial-gradient(900px 420px at 50% 0%, rgba(25, 181, 255, 0.12), transparent 60%),
+    linear-gradient(180deg, var(--bg), var(--bg-deep));
+  border-top: 1px solid var(--line);
+}
+.box-list {
+  list-style: none; margin: 42px 0 0; padding: 0;
+  display: grid; gap: 14px;
+}
+.box-list li {
+  background: linear-gradient(180deg, var(--surface-2), var(--surface));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+}
+.box-list li:hover { border-color: rgba(25, 181, 255, 0.55); }
+.box-list strong { display: block; font-size: 1.08rem; margin-bottom: 4px; }
+.box-list span { color: var(--muted); font-size: 0.97rem; }
+@media (min-width: 760px) { .box-list { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1080px) { .box-list { grid-template-columns: repeat(4, 1fr); } }
+.box-close {
+  text-align: center;
+  font-size: clamp(1.7rem, 4.5vw, 2.8rem);
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  margin: 52px 0 0;
+}
+.box-close em { font-style: normal; color: var(--neon); text-shadow: 0 0 26px rgba(25, 181, 255, 0.4); }
