@@ -130,6 +130,20 @@ a { color: var(--neon); }
   margin-bottom: 0.55em;
 }
 .hero-sub { color: var(--muted); font-size: 1.16rem; max-width: 540px; }
+.launch-badge {
+  display: inline-flex; align-items: center; gap: 9px;
+  margin: 4px 0 0; padding: 8px 16px;
+  background: var(--neon-soft);
+  border: 1px solid rgba(25, 181, 255, 0.45);
+  border-radius: 999px;
+  color: var(--text); font-size: 0.95rem; font-weight: 700;
+}
+.launch-dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: var(--neon);
+  box-shadow: 0 0 10px var(--neon-glow);
+  flex: none;
+}
 .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin: 28px 0 18px; }
 .hero-note { color: var(--muted); font-size: 0.95rem; margin: 0; }
 .hero-media {
