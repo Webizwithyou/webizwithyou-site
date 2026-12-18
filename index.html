@@ -39,6 +39,7 @@
         <p class="hero-companion">We don&rsquo;t just sell to you, we grow with you.</p>
         <p class="hero-sub">Starting from scratch or organizing a business that already exists &mdash; we educate, work alongside, and grow with our partners. Formation, plan, website, phone, email, systems, a trained employee in your CEO desk, and a dedicated assistant beside you at the start.</p>
         <p class="hero-sell-line">Equipping an educated employee with all the modern technology in order to run your business like a CEO.</p>
+        <p class="launch-badge"><span class="launch-dot" aria-hidden="true"></span>Launching early 2027 &mdash; now booking strategy calls</p>
         <div class="hero-ctas">
           <a class="btn btn-large" href="#contact">Book a strategy call</a>
           <a class="btn btn-ghost btn-large" href="#business-in-a-box">See what&rsquo;s in the box</a>
@@ -308,18 +309,14 @@
     <div class="wrap wrap-narrow">
       <p class="eyebrow">Start here</p>
       <h2>Book your strategy call</h2>
-      <p class="section-lede">Bring the idea &mdash; or the business you already have. On the call, we&rsquo;ll map your box and what comes off your plate first.</p>
+      <p class="section-lede">Bring the idea &mdash; or the business you already have. On the call, we&rsquo;ll map your box and what comes off your plate first. WeBiz launches early 2027 &mdash; book your strategy call now to hold your place at the front of the line.</p>
 
       <!--
-        TODO (form wiring): The consultation form on the current live site is a native
-        GoHighLevel form-builder element rendered inside the GHL-hosted page
-        (data-ghl-form-element="form", fields: First Name / Last Name / Phone / Email).
-        Its page source exposes NO embeddable widget URL (no api.leadconnectorhq.com/widget/form/<id>
-        iframe and no form_embed.js script), so it cannot be embedded here as-is.
-        To keep leads flowing to the same place, get the form's embed code from
-        GoHighLevel (Sites > Forms > [consultation form] > Integrate/Embed) and either
-        paste the iframe embed in place of this form, or point this form's action at the
-        form's real submission endpoint. Until then this form does not submit anywhere.
+        Form wiring (Dec 18, 2026): script.js submits this form through
+        FormSubmit's AJAX endpoint, which emails each submission to the
+        WeBiz inbox with the subject "New strategy call lead — webizwithyou.com".
+        The visitor sees a real confirmation on success, and an honest error
+        plus a direct email fallback if delivery ever fails.
       -->
       <form class="contact-form" id="strategy-form" action="#" method="post">
         <div class="form-row">
