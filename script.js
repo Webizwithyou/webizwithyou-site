@@ -28,12 +28,16 @@
     }
     show('Sending your request…');
 
+    var smsBox = form.elements['sms_consent'];
     var payload = {
       name: form.elements['name'].value,
       business: form.elements['business'].value,
       email: form.elements['email'].value,
       phone: form.elements['phone'].value,
       needs: form.elements['needs'].value,
+      sms_text_alerts: (smsBox && smsBox.checked)
+        ? 'Yes — opted in to WeBiz account notification text messages'
+        : 'No',
       _subject: 'New strategy call lead — webizwithyou.com',
       _template: 'table',
       _captcha: 'false',
